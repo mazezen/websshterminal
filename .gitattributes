@@ -5,3 +5,4 @@
 # *.ts linguist-vendored
 
 web/** linguist-vendored
+dist/** linguist-vendored
