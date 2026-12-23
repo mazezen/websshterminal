@@ -1,5 +1,7 @@
-*.vue linguist-language=Go
-*.html linguist-vendored
-*.css linguist-vendored
-*.js linguist-vendored
-*.ts linguist-vendored
+# *.vue linguist-language=Go
+# *.html linguist-vendored
+# *.css linguist-vendored
+# *.js linguist-vendored
+# *.ts linguist-vendored
+
+web/** linguist-vendored
